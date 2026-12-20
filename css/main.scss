@@ -10,7 +10,7 @@ img { margin-bottom: 24px;
 
 
 body {
-	padding-top: 70px;
+	padding-top: 0;
 }
 
 figcaption {
@@ -21,7 +21,11 @@ figcaption {
 
 
 
-/* Top navigation bar */
+/* Keep page content below the navigation when the links wrap. */
+body > .navbar-fixed-top {
+  position: sticky;
+  margin-bottom: 16px;
+}
 
 
 p.byline {
