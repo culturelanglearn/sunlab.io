@@ -5,7 +5,7 @@ layout: default
 <div class="row">
   <div class="col-sm-12">
 
-    <h1>
+    <h1 class="home-welcome">
       Welcome to the <br>
       Culture, Language & Learning Lab
     </h1>
@@ -124,6 +124,19 @@ layout: default
 
 
 <style>
+  body:has(.home-welcome) {
+    padding-top: 0;
+  }
+
+  body:has(.home-welcome) > .navbar-fixed-top {
+    position: sticky;
+    margin-bottom: 0;
+  }
+
+  .home-welcome {
+    margin-top: clamp(24px, 3vw, 40px);
+  }
+
   /* Social media links */
 
 .social-follow {
