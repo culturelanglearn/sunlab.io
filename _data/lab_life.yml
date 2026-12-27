@@ -10,3 +10,12 @@
     - image: /images/lab-life/2026-guangzhou/hotpot.jpg
       caption: Enjoying beef hotpot together!
       alt: The group seated around a long restaurant table with shared hotpots.
+
+- title: A Lab Dinner in Hong Kong
+  date: "2026-09-17"
+  location: Hong Kong
+  description: We met for dinner in Hong Kong and gathered around a shared pot.
+  photos:
+    - image: /images/lab-life/2026-09-hong-kong/team-dinner.jpg
+      caption: Around the table at our September lab dinner.
+      alt: Six lab members gathered around a wooden restaurant table with a pot simmering in the middle.

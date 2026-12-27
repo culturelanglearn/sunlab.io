@@ -11,7 +11,12 @@ excerpt: A glimpse into our life together, both in and beyond the lab.
   {% for event in events %}
     <article>
       <h2>{{ event.title | escape }}</h2>
-      <p class="event-meta"><time datetime="{{ event.date }}">{{ event.date | append: '-01' | date: '%B %Y' }}</time> · {{ event.location | escape }}</p>
+      {% if event.date.size == 7 %}
+        {% assign display_date = event.date | append: '-01' | date: '%B %Y' %}
+      {% else %}
+        {% assign display_date = event.date | date: '%B %-d, %Y' %}
+      {% endif %}
+      <p class="event-meta"><time datetime="{{ event.date }}">{{ display_date }}</time> · {{ event.location | escape }}</p>
       <p>{{ event.description | escape }}</p>
       <div class="event-gallery">
         {% for photo in event.photos %}
