@@ -1,0 +1,12 @@
+- title: A Day in Guangzhou
+  date: "2026-12"
+  location: Guangzhou, China
+  description: >-
+    Our team headed to Guangzhou for a visit to South China Normal University, where Professor Xin Sun shared her research framework and recent work. We are grateful to Professor Song for the warm welcome and wonderful hospitality. Great conversations, lovely people, and delicious beef hotpot — a day well spent!
+  photos:
+    - image: /images/lab-life/2026-guangzhou/university.jpg
+      caption: Our team at South China Normal University
+      alt: Nine members of the group standing together outside the university entrance in Guangzhou.
+    - image: /images/lab-life/2026-guangzhou/hotpot.jpg
+      caption: Enjoying beef hotpot together!
+      alt: The group seated around a long restaurant table with shared hotpots.

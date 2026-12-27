@@ -8,32 +8,19 @@
 		<span class="icon-bar"></span>
 	  </button>
 	
-    <a class="navbar-brand" href="{{ site.url }}{{ site.baseurl }}/">Culture, Language & Learning Lab @PolyU HK</a>
+    <a class="navbar-brand" href="{{ '/' | relative_url }}">Culture, Language & Learning Lab @PolyU HK</a>
 	</div>
 	<div class="collapse navbar-collapse" id="navbar-collapse-1">
 	  <ul class="nav navbar-nav navbar-right">
-		<li><a href="{{ site.url }}{{ site.baseurl }}/">Home</a></li>
-		<li><a href="{{ site.url }}{{ site.baseurl }}/team">Team</a></li>
-		<li><a href="{{ site.url }}{{ site.baseurl }}/vacancies">Vacancies</a></li>
-		<li><a href="{{ site.url }}{{ site.baseurl }}/research">Research</a></li>
-		<li><a href="{{ site.url }}{{ site.baseurl }}/publications">Publications</a></li>
-		<li><a href="{{ site.url }}{{ site.baseurl }}/outreach/">Outreach</a></li>
-		<li><a href="{{ site.url }}{{ site.baseurl }}/participate"><b>Participate</b></a></li>
-	<!-- li><a href="{{ site.url }}{{ site.baseurl }}/pictures">(Pics)</a></li> -->	
+		<li><a href="{{ '/' | relative_url }}">Home</a></li>
+		<li><a href="{{ '/team' | relative_url }}">Team</a></li>
+		<li><a href="{{ '/lab-life/' | relative_url }}">Lab Life</a></li>
+		<li><a href="{{ '/vacancies' | relative_url }}">Vacancies</a></li>
+		<li><a href="{{ '/research' | relative_url }}">Research</a></li>
+		<li><a href="{{ '/publications' | relative_url }}">Publications</a></li>
+		<li><a href="{{ '/outreach/' | relative_url }}">Outreach</a></li>
+		<li><a href="{{ '/participate' | relative_url }}"><b>Participate</b></a></li>
 	  </ul>
 	</div>
   </div>
 </div>
-
-<style>
-  @media (min-width: 768px) and (max-width: 1100px) {
-    .navbar-nav > li > a {
-      padding-left: 10px;
-      padding-right: 10px;
-    }
-
-    .navbar-brand {
-      font-size: 17px;
-    }
-  }
-</style>

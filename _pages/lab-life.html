@@ -1,0 +1,38 @@
+---
+title: Lab Life
+layout: textlay
+permalink: /lab-life/
+excerpt: A glimpse into our life together, both in and beyond the lab.
+---
+<main class="lab-life">
+  <h1>{{ page.title }}</h1>
+  <p>{{ page.excerpt }}</p>
+  {% assign events = site.data.lab_life | sort: 'date' | reverse %}
+  {% for event in events %}
+    <article>
+      <h2>{{ event.title | escape }}</h2>
+      <p class="event-meta"><time datetime="{{ event.date }}">{{ event.date | append: '-01' | date: '%B %Y' }}</time> · {{ event.location | escape }}</p>
+      <p>{{ event.description | escape }}</p>
+      <div class="event-gallery">
+        {% for photo in event.photos %}
+          <figure>
+            <a href="{{ photo.image | relative_url }}" aria-haspopup="dialog">
+              <img src="{{ photo.image | relative_url }}" alt="{{ photo.alt | escape }}">
+            </a>
+            <figcaption>{{ photo.caption | escape }}</figcaption>
+          </figure>
+        {% endfor %}
+      </div>
+    </article>
+  {% endfor %}
+  <dialog aria-label="Enlarged photograph">
+    <button type="button" class="close-photo" autofocus>Close</button>
+    <img class="large-photo" alt="">
+    <p class="photo-caption" aria-live="polite"></p>
+    <div class="photo-controls">
+      <button type="button" class="previous-photo">Previous</button>
+      <button type="button" class="next-photo">Next</button>
+    </div>
+  </dialog>
+</main>
+<script defer src="{{ '/js/lab-life.js' | relative_url }}"></script>

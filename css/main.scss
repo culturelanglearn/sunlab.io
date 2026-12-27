@@ -95,3 +95,66 @@ firstp {
     margin-right: 30px;
 }
 
+
+@media (min-width: 768px) {
+  .navbar > .container-fluid { max-width: 1280px; }
+  .navbar-nav > li > a { padding-left: 10px; padding-right: 10px; }
+}
+
+@media (min-width: 768px) and (max-width: 1199px) {
+  .navbar .navbar-header { float: none; text-align: center; }
+  .navbar .navbar-brand { float: none; display: inline-block; }
+  .navbar .navbar-collapse { text-align: center; }
+  .navbar .navbar-nav.navbar-right { float: none !important; display: inline-flex; margin: 0; }
+}
+
+@media (max-width: 767px) {
+  .navbar .navbar-brand {
+    max-width: calc(100% - 64px);
+    height: auto;
+    font-size: 16px;
+  }
+}
+
+.lab-life {
+  article { margin: 32px 0 40px; }
+  article + article { border-top: 1px solid #ddd; padding-top: 16px; }
+  .event-meta, figcaption { color: #595959; font-size: 0.9em; }
+  .event-gallery {
+    container-type: inline-size;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px 16px;
+    margin-top: 22px;
+  }
+  figure { min-width: 0; }
+  figure a { display: block; width: fit-content; max-width: 100%; }
+  figure img {
+    display: block;
+    max-width: 100%;
+    width: auto;
+    height: 33cqw;
+    object-fit: contain;
+    margin: 0;
+    border-radius: 7px;
+  }
+  figcaption { margin: 7px 0 0; text-align: left; }
+  dialog {
+    width: max-content;
+    max-width: 96vw;
+    max-height: 96vh;
+    border: 0;
+    border-radius: 7px;
+    padding: 12px;
+  }
+  dialog::backdrop { background: rgba(0, 0, 0, .8); }
+  dialog button { background: white; border: 1px solid #aaa; border-radius: 4px; padding: 4px 12px; }
+  .close-photo { display: block; margin: 0 0 8px auto; }
+  .large-photo { display: block; max-height: 68vh; max-width: 100%; margin: auto; object-fit: contain; }
+  .photo-caption { margin: 8px 0; }
+  .photo-controls { display: flex; justify-content: space-between; }
+  @media (max-width: 600px) {
+    .event-gallery { grid-template-columns: 1fr; }
+    figure img { width: 100%; height: auto; }
+  }
+}
