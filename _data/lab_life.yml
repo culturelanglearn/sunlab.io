@@ -14,6 +14,17 @@
       caption: Sharing beef hotpot with Dr. Song’s team!
       alt: The group seated around a long restaurant table with shared hotpots.
 
+- title: Joint Lab Retreat in Hong Kong
+  emoji: "🎬"
+  date: "2026-12-04"
+  location: Hong Kong
+  description: >-
+    We joined Professor Shaonan Wang, Professor Jixing Li, and their labs for a joint retreat in Hong Kong. After the retreat, we headed to the cinema together to see *You Can See Everything*.
+  photos:
+    - image: /images/lab-life/2026-12-hong-kong/cinema.png
+      caption: Together at the cinema after our joint lab retreat.
+      alt: Nine retreat participants pose in the cinema lobby, several holding drinks and snacks.
+
 - title: A Lab Dinner in Hong Kong
   emoji: "🥢"
   date: "2026-09-17"
