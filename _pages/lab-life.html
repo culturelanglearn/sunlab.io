@@ -10,7 +10,7 @@ excerpt: A glimpse into our life together, both in and beyond the lab.
   {% assign events = site.data.lab_life | sort: 'date' | reverse %}
   {% for event in events %}
     <article>
-      <h2>{{ event.title | escape }}</h2>
+      <h2>{{ event.title | escape }}{% if event.emoji %} <small aria-hidden="true">{{ event.emoji | escape }}</small>{% endif %}</h2>
       {% if event.date.size == 7 %}
         {% assign display_date = event.date | append: '-01' | date: '%B %Y' %}
       {% else %}

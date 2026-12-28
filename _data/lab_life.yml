@@ -1,4 +1,5 @@
 - title: A Day in Guangzhou
+  emoji: "💬"
   date: "2026-12-09"
   location: Guangzhou, China
   description: |-
@@ -14,6 +15,7 @@
       alt: The group seated around a long restaurant table with shared hotpots.
 
 - title: A Lab Dinner in Hong Kong
+  emoji: "🥢"
   date: "2026-09-17"
   location: Hong Kong
   description: Six of us got together for dinner in Hong Kong. With the pot bubbling in the middle and everyone squeezed into the photo, this is how we’ll remember that evening :)
